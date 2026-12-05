@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Lato", ui-sans-serif, system-ui, sans-serif;
+
+  --color-frame: #451548;
+  --color-sidebar: #572159;
+  --color-plum: #4a154b;
+  --color-ink: #1d1c1d;
+  --color-ink-muted: #616061;
+  --color-link: #1264a3;
+  --color-highlight: #fef9e7;
+  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --color-heading: #181818;
+  --color-cta: #730394;
+  --color-cta-hover: #5a0274;
+  --color-wash: #eaf5fe;
+  --animate-message-in: message-in 400ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-flash: flash 1.6s ease-out both;
+  @keyframes flash {
+    0%,
+    100% {
+      background-color: transparent;
+    }
+    20% {
+      background-color: var(--color-sky-100);
+    }
+  }
+
+  @keyframes message-in {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+      filter: blur(var(--blur, 0px));
+    }
+    to {
+      opacity: 1;
+      transform: none;
+      filter: blur(0);
+    }
+  }
+}
+
+button {
+  cursor: pointer;
+}
+
+* {
+  scrollbar-width: thin;
+}

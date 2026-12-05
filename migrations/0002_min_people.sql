@@ -1,0 +1,1 @@
+ALTER TABLE channel_settings ADD COLUMN min_people INTEGER NOT NULL DEFAULT 2;
