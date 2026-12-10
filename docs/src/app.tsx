@@ -63,7 +63,7 @@ export default function App() {
 
   return (
     <div className="overflow-x-clip bg-wash text-ink">
-      <div className="flex h-[78dvh] flex-col bg-[linear-gradient(#fff_40%,var(--color-wash))]">
+      <div className="flex flex-col md:h-[78dvh] bg-[linear-gradient(#fff_40%,var(--color-wash))]">
         <PageHeader />
         <section
           aria-label="Demo: a Slack thread getting a huddle nudge"
@@ -71,7 +71,7 @@ export default function App() {
           aria-hidden={config.inert || undefined}
           className={`${config.inert ? "pointer-events-none select-none" : ""} grid min-h-0 flex-1 place-items-center px-10 pb-6 perspective-[2000px] md:px-16`}
         >
-          <div className="flex aspect-[9/19] w-full max-w-[min(360px,calc((78dvh-16rem)*9/19))] flex-col overflow-hidden rounded-[2.75rem] border-[10px] border-neutral-900 bg-frame shadow-2xl shadow-black/40 [transform:rotateX(4deg)_rotateY(-8deg)] md:aspect-auto md:h-[calc((78dvh-16rem)/0.7)] md:w-full md:max-w-[1600px] md:rounded-2xl md:border-0 md:ring-1 md:ring-black/20 md:[zoom:0.7]">
+          <div className="flex aspect-[9/19] w-[calc(clamp(min(240px,80vw),(100dvh-16rem)*9/19,min(330px,80vw))/0.8)] flex-col [zoom:0.8] overflow-hidden rounded-[2.75rem] border-[10px] border-neutral-900 bg-frame shadow-2xl shadow-black/40 [transform:rotateX(4deg)_rotateY(-8deg)] md:aspect-auto md:h-[calc((78dvh-16rem)/0.7)] md:w-full md:max-w-[1600px] md:rounded-2xl md:border-0 md:ring-1 md:ring-black/20 md:[zoom:0.7]">
             <TopBar />
             <div className="flex min-h-0 flex-1">
               <Rail />
